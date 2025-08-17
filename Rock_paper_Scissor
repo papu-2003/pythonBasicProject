@@ -1,0 +1,26 @@
+import random
+emojis={"r":"🪨","s":"✂","p":"📰"}
+choices=("r","p","s")
+print("Enter Your Guess:")
+while True:
+    your_choice=input("Enter your choice:").lower()
+    if your_choice not in choices:
+        print("Invalid Choice!!")
+        continue
+    computer_choice=random.choice(choices)
+    print(f"your choice is {emojis[your_choice]}")
+    print(f"Computer's choice is {emojis[computer_choice]}")
+    if your_choice==computer_choice:
+        print("Tie!")
+    elif(
+        (your_choice=="r" and computer_choice=="s") or
+        (your_choice=="p" and computer_choice=="r") or
+        (your_choice=="s" and computer_choice=="p")) :
+            print("You Won")
+         
+    else:
+        print("You Lose!")
+    
+    should_continue=input("You want play again say y/n:").lower()
+    if should_continue=="n":
+        break
