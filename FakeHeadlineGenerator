@@ -1,0 +1,41 @@
+import random
+name=[
+    "Papu",
+    "Sameer",
+    "Aditya",
+    "Sambit",
+    "Rudra",
+    "Ripu",
+    "Swagat"
+]
+actions=[
+    "launches",
+    "cancels",
+    "dances with",
+    "eats",
+    "declares war on",
+    "orders",
+    "celebrate",
+    
+]
+places=[
+    "in GIET",
+    "at JJ",
+    "near to BN",
+    "at Sefali",
+    "at Haldianala",
+    "at paidCanteen",
+    "at Busstand"
+]
+while True:
+    name=random.choice(name)
+    actions=random.choice(actions)
+    places=random.choice(places)
+    
+    headline=print(f"BREAKING NEWS:{name} {actions} {places}")
+    user_input=input("\nDo you want another headline? (Yes/no)").strip().lower()
+    if user_input=="no":
+        break
+    
+print("Thanks for using fakeheadline generator.Have a fun day")
+    
