@@ -1,0 +1,16 @@
+import random
+number_to_guess = random.randint(1,100)
+print(number_to_guess)
+while True:
+    try:
+        guess=int(input("Guess the Number:"))
+    
+        if guess < number_to_guess:
+            print("Too Low!")
+        elif guess > number_to_guess:
+            print("Too High!")
+        else:
+            print("Congratulations! you guessed the number")
+            break
+    except ValueError:
+        print("Please enter a valid number")

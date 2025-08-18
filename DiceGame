@@ -1,0 +1,17 @@
+import random
+roll=int(input("Enter how much time you want to Roll:"))
+count=0
+for i in range(roll):
+    choice=input("Want to play the game Y/N:").lower()
+    if choice=="y":
+        die1=random.randint(1,6)
+        die2=random.randint(1,6)
+        print(f"{die1},{die2}")
+        count+=1
+        print(f"You rolled the dice for{count} times")
+    elif choice=="n":
+        print("Thanks for Playing")
+        break
+    else:
+        print("Invalid Choice!")
+print(f"You Rolled the Dice for {count} times")       
